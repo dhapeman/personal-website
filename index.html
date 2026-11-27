@@ -99,11 +99,7 @@
         .pt .w { background: #1d6fa5; }
         .pt .w svg { width: 44px; height: 44px; }
 
-        /* Photos */
-        .pols { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 14px 10px; padding: 10px 0; }
-        .pol { background: #fff; padding: 9px 9px 30px; width: 158px; box-shadow: 0 2px 3px rgba(0, 0, 0, .12), 0 14px 22px -14px rgba(0, 0, 0, .4); transition: transform .2s; }
-        .pol:hover { transform: rotate(0) scale(1.05) !important; z-index: 2; position: relative; }
-        .phx { width: 100%; height: 140px; background: #e9e4da center / cover no-repeat; cursor: zoom-in; }
+        /* Photo popup */
         #lb { position: fixed; inset: 0; background: rgba(15, 13, 10, .88); display: none; align-items: center; justify-content: center; z-index: 50; }
         #lb.on { display: flex; }
         #lb .big { width: 90vw; height: 90vh; cursor: zoom-out; background: center / contain no-repeat; }
@@ -146,7 +142,6 @@
         .pt li { background: #fff !important; color: #444; box-shadow: 0 1px 0 #e0ddd8; min-height: 0; gap: 14px; }
         .pt svg, .pt .s svg, .pt .w svg { color: #a08060; width: 36px; height: 36px; }
         .pt .row svg { width: 30px; height: 30px; }
-        .pol { box-shadow: 0 1px 2px rgba(0, 0, 0, .1), 0 10px 16px -12px rgba(0, 0, 0, .3); }
         .sd1 svg { filter: sepia(.4) saturate(.5) contrast(.9) brightness(1.05); }
         .sd1 .tx { color: #3a342c; }
         .bizc { background: #e6dfd2; color: #2c2c2c; transform: rotate(.8deg); box-shadow: 0 1px 2px rgba(0, 0, 0, .1), 0 16px 22px -16px rgba(0, 0, 0, .3); }
@@ -171,10 +166,7 @@
             .cal b, .cal span { padding-right: 46px; }
             .pic, .pt { grid-template-columns: 1fr; }
             .pt li { min-height: 130px; }
-            .pols { grid-template-columns: repeat(2, auto); }
-            .pol { width: 148px; }
-            .phx { height: 130px; }
-            .bizc { padding: 30px 26px 26px; }
+                        .bizc { padding: 30px 26px 26px; }
             .fore .spark { width: 28px; height: 28px; right: 18px; top: 18px; }
             .sd1 .tx { left: 18px; top: 12px; }
             .sd1 .tx b { font-size: 1.3rem; }
@@ -266,11 +258,6 @@
       <li class="s"><svg class="ic" viewBox="0 0 40 40"><use href="#i-football"/></svg><p>The Pittsburgh Steelers</p></li>
       <li class="w"><svg class="ic" viewBox="0 0 40 40"><use href="#i-orbit"/></svg><p>Exploring the world</p></li>
     </ul>
-  </section>
-
-  <section>
-    <h2>Photos</h2>
-    <div class="pols"><div class="pol" style="transform:rotate(-2deg)"><div class="phx" role="button" tabindex="0" aria-label="Hiking a ridge above a waterfall (open larger)" style="background-image:url(img/photos/1-thumb.jpg)" data-full="img/photos/1.jpg"></div></div><div class="pol" style="transform:rotate(5deg)"><div class="phx" role="button" tabindex="0" aria-label="With two friends at a wedding (open larger)" style="background-image:url(img/photos/2-thumb.jpg)" data-full="img/photos/2.jpg"></div></div><div class="pol" style="transform:rotate(-3deg)"><div class="phx" role="button" tabindex="0" aria-label="Deadlifting in the gym (open larger)" style="background-image:url(img/photos/3-thumb.jpg)" data-full="img/photos/3.jpg"></div></div><div class="pol" style="transform:rotate(2deg)"><div class="phx" role="button" tabindex="0" aria-label="With a friend on a mountain trail above a lake (open larger)" style="background-image:url(img/photos/4-thumb.jpg)" data-full="img/photos/4.jpg"></div></div><div class="pol" style="transform:rotate(-4deg)"><div class="phx" role="button" tabindex="0" aria-label="On the pickleball court (open larger)" style="background-image:url(img/photos/5-thumb.jpg)" data-full="img/photos/5.jpg"></div></div><div class="pol" style="transform:rotate(3deg)"><div class="phx" role="button" tabindex="0" aria-label="With a friend at a rooftop bar (open larger)" style="background-image:url(img/photos/6-thumb.jpg)" data-full="img/photos/6.jpg"></div></div></div>
   </section>
 
   <section>
