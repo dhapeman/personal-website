@@ -3,264 +3,308 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doug Hapeman</title>
+    <title>Doug Hapeman | Founder & CEO of Mozy Care</title>
+    <meta name="description" content="Founder and CEO of Mozy Care: robot-assisted check-ins and in-home care that help elders age with dignity. Previously co-founder of Foresight Mental Health.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:title" content="Doug Hapeman | Founder & CEO of Mozy Care">
+    <meta property="og:description" content="Robot-assisted check-ins and in-home care that help elders age with dignity. Previously co-founder of Foresight Mental Health.">
+    <meta property="og:image" content="https://doughapeman.com/img/photo.jpg">
+    <meta property="og:url" content="https://doughapeman.com">
+    <meta property="og:type" content="profile">
+    <meta name="twitter:card" content="summary">
     <style>
+        @font-face { font-family: "Newsreader"; font-weight: 500; font-display: swap; src: url(fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
+        @font-face { font-family: "Libre Caslon Text"; font-weight: 700; font-display: swap; src: url(fonts/libre-caslon-text-latin-700-normal.woff2) format("woff2"); }
+
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: Georgia, "Times New Roman", serif;
-            color: #2c2c2c;
-            background: #f5f3ef;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        main {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 100px 32px;
-        }
+        body { font-family: Georgia, "Times New Roman", serif; color: #2c2c2c; background: #f5f3ef; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+        main { max-width: 720px; margin: 0 auto; padding: 100px 32px; }
+        ul { list-style: none; }
 
         /* Header */
-        .hero {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-            margin-bottom: 64px;
-        }
-
-        .photo {
-            width: 120px;
-            height: 120px;
-            border-radius: 8px;
-            object-fit: cover;
-            flex-shrink: 0;
-        }
-
-        .hero h1 {
-            font-size: 2.2rem;
-            font-weight: 400;
-            line-height: 1.2;
-            letter-spacing: -0.03em;
-        }
-
-        .tagline {
-            font-size: 1.15rem;
-            font-style: italic;
-            color: #555;
-            margin-top: 8px;
-        }
-
-        .subline {
-            font-size: 1.1rem;
-            color: #444;
-            margin-top: 4px;
-        }
+        .hero { display: flex; align-items: center; gap: 32px; margin-bottom: 64px; }
+        .photo { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; flex-shrink: 0; cursor: zoom-in; }
+        .hero h1 { font-size: 2.2rem; font-weight: 400; line-height: 1.2; letter-spacing: -.03em; }
+        .tagline { font-size: 1.15rem; font-style: italic; color: #555; margin-top: 8px; }
+        .tagline a { color: inherit; text-decoration: none; border-bottom: 1px solid #d4c4b0; }
+        .subline { font-size: 1.1rem; color: #444; margin-top: 4px; }
 
         /* Sections */
-        section {
-            margin-bottom: 40px;
-            padding-left: 24px;
-            border-left: 2px solid #e0ddd8;
-        }
+        section { margin-bottom: 56px; }
+        h2 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: #a08060; margin-bottom: 16px; }
+        .plain { padding-left: 24px; border-left: 2px solid #e0ddd8; }
+        .plain p { font-size: 1.1rem; color: #444; }
+        .card { border-radius: 14px; padding: 28px 30px; }
+        .card + .card { margin-top: 14px; }
+        .k { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+        .ic { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
-        h2 {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: #a08060;
-            margin-bottom: 16px;
-        }
+        /* Professional */
+        .mozy, .fore { position: relative; }
+        .mozy p, .fore p { font-size: 1.02rem; line-height: 1.65; color: #555; }
+        .mozy { background: #FBF6EE; border: 1px solid #E6D8C6; color: #3A2A22; }
+        .mozy::after { content: ""; position: absolute; right: 26px; top: 24px; width: 30px; height: 42px; border-radius: 999px 999px 0 0; border: 2px solid #B8553A; background: radial-gradient(ellipse at 50% 92%, #E8A46B, transparent 70%); }
+        .mozy .k { color: #B8553A; }
+        .mozy h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 1.6rem; line-height: 1.2; margin: 6px 0 10px; letter-spacing: -.01em; }
+        .mozy h3 a { color: inherit; text-decoration: none; border-bottom: 2px solid #E8A46B; }
+        .fore { background: #F1F4F0; border: 1px solid #D3DDD0; color: #31312F; }
+        .fore .spark { position: absolute; right: 24px; top: 24px; width: 40px; height: 40px; }
+        .fore .k { color: #1C4220; }
+        .fore h3 { font-family: "Libre Caslon Text", Georgia, serif; font-weight: 700; font-size: 1.5rem; line-height: 1.25; color: #1C4220; margin: 6px 0 10px; }
+        .fore h3 a { color: inherit; text-decoration: none; border-bottom: 2px solid #FF8A4C; }
 
-        p {
-            font-size: 1.1rem;
-            color: #444;
-        }
+        /* Fitness: felt banners */
+        .rod { height: 8px; border-radius: 4px; background: linear-gradient(#8a6a45, #5a3f22); margin: 0 -6px; position: relative; z-index: 1; }
+        .vin { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; padding: 0 8px; }
+        .vin li { text-align: center; color: #F6EBD3; padding: 22px 8px 48px; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 84%, 0 100%); position: relative; }
+        .vin li::before { content: ""; position: absolute; inset: 6px 6px 0; border: 1.5px dashed rgba(246, 235, 211, .6); border-bottom: 0; }
+        .vin li:nth-child(1) { background: #B8553A; }
+        .vin li:nth-child(2) { background: #3C4F6B; }
+        .vin li:nth-child(3) { background: #6F8468; }
+        .vin li:nth-child(4) { background: #C29A4B; }
+        .vin li:nth-child(5) { background: #5A4A42; }
+        .vin i { display: block; font-style: italic; font-size: .82rem; line-height: 1.3; min-height: 2.6em; }
+        .vin b { display: block; font-family: "Libre Caslon Text", Georgia, serif; font-weight: 700; font-size: 2.1rem; line-height: 1.1; margin: 6px 0; }
+        .vin b.sm { font-size: 1.3rem; line-height: 1.2; padding: 6px 0; }
+        .vin em { display: block; font-style: normal; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .66rem; font-weight: 700; letter-spacing: .16em; }
+        .bded { font-style: italic; text-align: center; font-size: 1rem; color: #555; margin-top: 14px; }
 
-        /* Roles */
-        .role {
-            margin-bottom: 16px;
-        }
+        /* Education */
+        .cal { background: #003262; color: #fff; border-bottom: 5px solid #FDB515; position: relative; overflow: hidden; }
+        .cal b, .usc b { display: block; font-weight: 400; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.01em; }
+        .cal span.m, .usc span.m { display: block; font-size: 1.05rem; margin-top: 2px; }
+        .cal span.m { color: #FDB515; }
+        .cal span.d { display: block; font-size: .98rem; color: #c5d3e3; margin-top: 2px; }
+        .cal svg.camp { position: absolute; right: 34px; bottom: -6px; height: 128px; width: auto; }
+        .usc { background: #fff; color: #111; border: 1.5px solid #111; border-top: 6px solid #C8102E; position: relative; }
+        .usc span.m { color: #C8102E; }
+        .usc span.d { display: block; font-size: .98rem; color: #555; margin-top: 2px; }
+        .usc img { position: absolute; right: 22px; top: 50%; margin-top: -34px; width: 74px; height: auto; }
 
-        .role:last-child {
-            margin-bottom: 0;
-        }
+        /* Professional interests */
+        .pic { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .pic li { background: #fff; border-radius: 12px; padding: 20px 20px 22px; font-size: 1.02rem; line-height: 1.45; color: #444; box-shadow: 0 1px 0 #e0ddd8; }
+        .pic svg { width: 36px; height: 36px; display: block; margin-bottom: 12px; color: #a08060; }
 
-        .role h3 {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #2c2c2c;
-        }
+        /* Personal interests */
+        .pt { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .pt li { border-radius: 14px; padding: 22px 20px 24px; color: #fff; font-size: 1rem; line-height: 1.45; min-height: 178px; display: flex; flex-direction: column; justify-content: space-between; }
+        .pt .row { display: flex; gap: 8px; }
+        .pt svg { width: 34px; height: 34px; }
+        .pt .g { background: #2F7D4A; }
+        .pt .s { background: #101820; }
+        .pt .s svg { color: #FFB612; width: 44px; height: 44px; }
+        .pt .w { background: #1d6fa5; }
+        .pt .w svg { width: 44px; height: 44px; }
 
-        .role .detail {
-            font-size: 0.95rem;
-            color: #666;
-            margin-top: 2px;
-        }
+        /* Photos */
+        .pols { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 14px 10px; padding: 10px 0; }
+        .pol { background: #fff; padding: 9px 9px 30px; width: 158px; box-shadow: 0 2px 3px rgba(0, 0, 0, .12), 0 14px 22px -14px rgba(0, 0, 0, .4); transition: transform .2s; }
+        .pol:hover { transform: rotate(0) scale(1.05) !important; z-index: 2; position: relative; }
+        .phx { width: 100%; height: 140px; background: #e9e4da center / cover no-repeat; cursor: zoom-in; }
+        #lb { position: fixed; inset: 0; background: rgba(15, 13, 10, .88); display: none; align-items: center; justify-content: center; z-index: 50; }
+        #lb.on { display: flex; }
+        #lb .big { width: 90vw; height: 90vh; cursor: zoom-out; background: center / contain no-repeat; }
+        #lb button { position: absolute; background: rgba(255, 255, 255, .14); border: 0; color: #fff; width: 46px; height: 46px; border-radius: 50%; font-size: 1.4rem; cursor: pointer; }
+        #lb .x { top: 18px; right: 18px; }
+        #lb.solo .pv, #lb.solo .nx { display: none; }
+        #lb .pv { left: 18px; top: 50%; }
+        #lb .nx { right: 18px; top: 50%; }
 
-        /* Lists */
-        .section-list {
-            list-style: none;
-            font-size: 1.1rem;
-            color: #444;
-        }
+        /* Contact: business card */
+        .bizc { width: 430px; max-width: 100%; min-height: 236px; margin: 6px auto; padding: 34px 36px 30px; display: flex; flex-direction: column; background: #1f1d1a; color: #efe4cf; transform: rotate(1.2deg); box-shadow: 0 1px 2px rgba(0, 0, 0, .15), 0 22px 30px -18px rgba(0, 0, 0, .4); border-radius: 4px; position: relative; }
+        .bizc::before { content: ""; position: absolute; left: 36px; top: 0; width: 44px; height: 5px; background: #c9a876; }
+        .bizc b { display: block; font-weight: 400; font-size: 1.7rem; letter-spacing: -.02em; line-height: 1.2; background: linear-gradient(100deg, #e7cf9f, #b08a4f 55%, #ecd9ad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .bizc i { display: block; color: #a89c88; font-size: 1rem; }
+        .bizc .ct { margin-top: auto; padding-top: 14px; border-top: 1px solid #3a352e; display: flex; justify-content: space-between; gap: 10px 18px; flex-wrap: wrap; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .86rem; }
+        .bizc .ct a { color: #c9a876; text-decoration: none; letter-spacing: .01em; }
+        .bizc .ct a:hover { color: #fff; }
 
-        .section-list li {
-            margin-bottom: 6px;
-        }
+        /* Where to find me */
+        .sd1 { border-radius: 14px; overflow: hidden; position: relative; }
+        .sd1 svg { display: block; width: 100%; height: auto; }
+        .sd1 .tx { position: absolute; left: 30px; top: 24px; color: #123a44; }
+        .sd1 .tx span { display: block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+        .sd1 .tx b { font-weight: 400; font-size: 2rem; letter-spacing: -.02em; line-height: 1.2; }
 
-        .section-list li:last-child {
-            margin-bottom: 0;
-        }
-
-        .section-list .detail {
-            display: block;
-            font-size: 0.95rem;
-            color: #888;
-            margin-top: 2px;
-        }
-
-        /* Accomplishments */
-        .accomplishments {
-            margin-top: 16px;
-        }
-
-        .accomplishments h3 {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.7rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: #bbb;
-            margin-bottom: 8px;
-        }
-
-        .accomplishments ul {
-            list-style: none;
-            font-size: 1rem;
-            color: #555;
-        }
-
-        .accomplishments li {
-            margin-bottom: 4px;
-        }
-
-        /* Location */
-        .location {
-            font-size: 1.1rem;
-            color: #444;
-        }
-
-        /* Contact Links */
-        .contact-links {
-            list-style: none;
-            display: flex;
-            gap: 28px;
-        }
-
-        .contact-links a {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            color: #a08060;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .contact-links a:hover {
-            color: #2c2c2c;
-        }
+        /* Understated palette */
+        .rod { height: 5px; background: #b9a58c; }
+        .vin li { color: #3a342c; }
+        .vin li:nth-child(1) { background: #E2CCC2; }
+        .vin li:nth-child(2) { background: #CDD3DB; }
+        .vin li:nth-child(3) { background: #D3DBCF; }
+        .vin li:nth-child(4) { background: #E8DBB9; }
+        .vin li:nth-child(5) { background: #D9CFC6; }
+        .vin li::before { border-color: rgba(58, 52, 44, .3); }
+        .cal { background: #fff; color: #2c2c2c; border: 1px solid #e0ddd8; border-left: 6px solid #003262; }
+        .cal span.m { color: #003262; }
+        .cal span.d { color: #666; }
+        .cal svg.camp { stroke: #003262; opacity: .8; height: 112px; }
+        .usc { border: 1px solid #e0ddd8; border-left: 6px solid #C8102E; }
+        .pt li { background: #fff !important; color: #444; box-shadow: 0 1px 0 #e0ddd8; min-height: 0; gap: 14px; }
+        .pt svg, .pt .s svg, .pt .w svg { color: #a08060; width: 36px; height: 36px; }
+        .pt .row svg { width: 30px; height: 30px; }
+        .pol { box-shadow: 0 1px 2px rgba(0, 0, 0, .1), 0 10px 16px -12px rgba(0, 0, 0, .3); }
+        .sd1 svg { filter: sepia(.4) saturate(.5) contrast(.9) brightness(1.05); }
+        .sd1 .tx { color: #3a342c; }
+        .bizc { background: #e6dfd2; color: #2c2c2c; transform: rotate(.8deg); box-shadow: 0 1px 2px rgba(0, 0, 0, .1), 0 16px 22px -16px rgba(0, 0, 0, .3); }
+        .bizc::before { background: #a08060; }
+        .bizc b { background: none; color: #2c2c2c; }
+        .bizc i { color: #6b6257; }
+        .bizc .ct { border-top-color: #cfc5b4; }
+        .bizc .ct a { color: #8a6c4c; }
+        .bizc .ct a:hover { color: #2c2c2c; }
 
         /* Responsive */
-        @media (max-width: 480px) {
+        @media (max-width: 560px) {
             main { padding: 60px 20px; }
             .hero { flex-direction: column; text-align: center; gap: 20px; }
             .hero h1 { font-size: 1.7rem; }
             .photo { width: 100px; height: 100px; }
-            .contact-links { justify-content: center; flex-wrap: wrap; gap: 16px; }
+            .card { padding: 24px 22px; }
+            .vin { grid-template-columns: repeat(3, 1fr); row-gap: 10px; }
+            .cal svg.camp { right: 16px; height: 104px; opacity: .55; }
+            .usc img { width: 54px; margin-top: -25px; right: 16px; }
+            .usc b, .usc span { padding-right: 62px; }
+            .cal b, .cal span { padding-right: 46px; }
+            .pic, .pt { grid-template-columns: 1fr; }
+            .pt li { min-height: 130px; }
+            .pols { grid-template-columns: repeat(2, auto); }
+            .pol { width: 148px; }
+            .phx { height: 130px; }
+            .bizc { padding: 30px 26px 26px; }
+            .fore .spark { width: 28px; height: 28px; right: 18px; top: 18px; }
+            .sd1 .tx { left: 18px; top: 12px; }
+            .sd1 .tx b { font-size: 1.3rem; }
         }
     </style>
 </head>
 <body>
-    <main>
-        <header class="hero">
-            <!--<img src="img/photo.jpg" alt="Doug Hapeman" class="photo">-->
-            <div class="hero-text">
-                <h1>Doug Hapeman</h1>
-                <p class="tagline">Building a better world</p>
-            </div>
-        </header>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="camp" viewBox="0 0 60 196" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M30 2v9M30 11l-8 33h16zM17 44h26v7H17zM19 51h22v27H19zM15 78h30v6H15zM19 84h22v100H19zM13 184h34v8H13zM4 192h52"/>
+      <path d="M22 78V63a2.2 2.2 0 0 1 4.4 0v15M27.8 78V63a2.2 2.2 0 0 1 4.4 0v15M33.6 78V63a2.2 2.2 0 0 1 4.4 0v15"/>
+      <circle cx="30" cy="97" r="5.5"/><path d="M30 97v-3.4M30 97l2.4 1.4"/>
+      <path d="M25 112v64M30 112v64M35 112v64" stroke-width="1" opacity=".7"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path fill="#FF8A4C" d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></symbol>
+<symbol id="i-soccer" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M20 12l7 5-2.7 8h-8.6L13 17zM20 12V3.5M27 17l8.5-3M24.3 25l5.2 7.5M15.7 25l-5.2 7.5M13 17l-8.5-3"/></symbol>
+<symbol id="i-volley" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M20 20c-1-6 1-12 5-16M20 20c5 3 11 4 16.500 2M20 20c-4 4-9 7-15 7.500M9 7c5 1 9 4 11 8M36 14c-3 5-8 8-13 9M12 35c0-6 2-11 6-14"/></symbol>
+<symbol id="i-paddle" viewBox="0 0 40 40"><rect x="9" y="3" width="18" height="22" rx="8"/><path d="M15.500 25h5v10a2.500 2.500 0 0 1-5 0z"/><circle cx="32" cy="30" r="5"/><path d="M30.500 29h.01M33.500 29h.01M32 32h.01"/></symbol>
+<symbol id="i-golf" viewBox="0 0 40 40"><path d="M15 33V4l15 5.500L15 15"/><ellipse cx="17" cy="34" rx="11" ry="3"/></symbol>
+<symbol id="i-football" viewBox="0 0 40 40"><path d="M5 35C3 21 21 3 35 5c2 14-16 32-30 30z"/><path d="M14 26l12-12M17.500 19.500l3 3M21 16l3 3M14 23l3 3"/></symbol>
+<symbol id="i-globe" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="7.500" ry="17"/><path d="M3 20h34M5.500 11.500h29M5.500 28.500h29"/></symbol>
+<symbol id="i-plane" viewBox="0 0 40 40"><path d="M4 19L36 5l-9 30-8-12zM19 23L36 5"/></symbol>
+<symbol id="i-orbit" viewBox="0 0 40 40"><circle cx="19" cy="22" r="11"/><ellipse cx="19" cy="22" rx="4.500" ry="11"/><path d="M8 22h22"/><path d="M3 30C-2 22 14 8 32 6" stroke-dasharray="1.500 3.500"/><path d="M38 3l-9 2.500 3 2 1 3.500z" fill="currentColor"/></symbol>
+<symbol id="i-robot" viewBox="0 0 40 40"><rect x="8" y="12" width="24" height="18" rx="5"/><path d="M20 12V6M15 37v-7M25 37v-7M4 19v6M36 19v6M15 25h10"/><circle cx="20" cy="4.500" r="1.500"/><circle cx="15" cy="19.500" r="1.500"/><circle cx="25" cy="19.500" r="1.500"/></symbol>
+<symbol id="i-care" viewBox="0 0 40 40"><path d="M20 34C8 26 4 20 4 14a8 8 0 0 1 16-2 8 8 0 0 1 16 2c0 6-4 12-16 20z"/><path d="M20 15v9M15.500 19.500h9"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 40 40"><path d="M14 28c-4-3-6-7-6-11a12 12 0 0 1 24 0c0 4-2 8-6 11v4H14zM15 36h10M20 5V2M6 9L4 7M34 9l2-2"/></symbol>
+<symbol id="i-cap" viewBox="0 0 40 40"><path d="M2 15l18-8 18 8-18 8zM10 19v9c3 3 6 4 10 4s7-1 10-4v-9M38 15v10"/></symbol>
+  </defs>
+</svg>
+<main>
+  <header class="hero">
+    <img src="img/photo.jpg" alt="Doug Hapeman" class="photo" role="button" tabindex="0" aria-label="Open photo larger" data-full="img/photo.jpg">
+    <div>
+      <h1>Doug Hapeman</h1>
+      <p class="tagline">Founder & CEO of <a href="https://mozycare.com" target="_blank" rel="noopener">Mozy Care</a></p>
+      <p class="subline">Building a better world</p>
+    </div>
+  </header>
 
-        <section>
-            <h2>Now</h2>
-            <ul class="section-list">
-                <li>Building in care delivery and assistive robotics</li>
-            </ul>
-        </section>
+  <section>
+    <h2>Now</h2>
+    <div class="plain"><p>Building Mozy Care: robot-assisted check-ins and in-home care, so our elders can age with dignity, on their own terms. Starting in Phoenix.</p></div>
+  </section>
 
-        <section>
-            <h2>Professional</h2>
-            <ul class="section-list">
-                <li>Co-Founder, CEO at Mozyne Health<span class="detail">Empowering family caregivers to provide high-quality care at home - and get paid to do it.</span></li>
-                <li>Co-Founder, Co-CEO at Foresight Mental Health<span class="detail">Expanding access to high-quality mental healthcare. Served 250,000+ patients and counting. Currently Series D stage.</span></li>
-            </ul>
-        </section>
+  <section>
+    <h2>Professional</h2>
+    <div class="card mozy">
+      <span class="k">Founder, CEO</span>
+      <h3><a href="https://mozycare.com" target="_blank" rel="noopener">Mozy Care</a></h3>
+      <p>Peace of mind for families, independence for their aging parents. Professional in-home caregivers, plus Mozy, a small home robot our care team uses to check in every day. Mozy Care is part of Mozyne Health, which also empowers family caregivers to provide care at home and get paid to do it.</p>
+    </div>
+    <div class="card fore">
+      <svg class="spark"><use href="#spark"/></svg>
+      <span class="k">Co-Founder, Co-CEO</span>
+      <h3><a href="https://foresightmentalhealth.com/" target="_blank" rel="noopener">Foresight Mental Health</a></h3>
+      <p>Expanding access to high-quality mental healthcare. Served 250,000+ patients and counting. Currently Series D stage. Backed by Sequoia.</p>
+    </div>
+  </section>
 
-        <section>
-            <h2>Education</h2>
-            <ul class="section-list">
-                <li>UC Berkeley - EECS<span class="detail">Left to build Foresight</span></li>
-                <li>Upper St. Clair High School<span class="detail">Soccer: 2x PIAA State Champion, All-State</span></li>
-            </ul>
-        </section>
+  <section>
+    <h2>Fitness</h2>
+    <div class="rod"></div>
+    <ul class="vin"><li><i>Deadlift</i><b class="">500</b><em>LBS · 2026</em></li><li><i>Mile</i><b class="">4:59</b><em>2025</em></li><li><i>Deadlift + mile, same day</i><b class="sm">450 LBS<br>+ 5:19</b><em>2025</em></li><li><i>1,000 lbs club</i><b class="">1,000</b><em>LBS · 2024</em></li><li><i>New York City Marathon</i><b class="">26.2</b><em>MI · 2024</em></li></ul>
+    <p class="bded">My fitness pursuits are in honor of my late great friend, Clayton Dubbs, the fittest man I'll ever know.</p>
+  </section>
 
-        <section>
-            <h2>Fitness</h2>
-            <p>My fitness pursuits are in honor of my late great friend, Clayton Dubbs, the fittest man I'll ever know.</p>
-            <div class="accomplishments">
-                <h3>Selected Accomplishments</h3>
-                <ul>
-                    <li>4:59 mile (2025)</li>
-                    <li>450 lbs deadlift and 5:19 mile in the same day (2025)</li>
-                    <li>1,000 lbs club (2024)</li>
-                    <li>New York City Marathon (2024)</li>
-                </ul>
-            </div>
-        </section>
+  <section>
+    <h2>Education</h2>
+    <div class="card cal">
+      <svg class="camp" viewBox="0 0 60 196" stroke="#FDB515" stroke-width="1.6"><use href="#camp"/></svg>
+      <b>UC Berkeley</b><span class="m">Electrical Engineering and Computer Science</span><span class="d">Left to build Foresight</span>
+    </div>
+    <div class="card usc">
+      <img src="img/usc.png" alt="Upper St. Clair">
+      <b>Upper St. Clair High School</b><span class="m">Valedictorian</span><span class="d">Soccer: 2x PIAA State Champion, All-State</span>
+    </div>
+  </section>
 
-        <section>
-            <h2>Professional Interests</h2>
-            <ul class="section-list">
-                <li>Teaching robots skills that help people</li>
-                <li>Designing specialized care models for underserved patient populations</li>
-                <li>New company formation and strategy</li>
-                <li>K-12 education and postgraduate retraining</li>
-            </ul>
-        </section>
+  <section>
+    <h2>Professional Interests</h2>
+    <ul class="pic"><li><svg class="ic" viewBox="0 0 40 40"><use href="#i-robot"/></svg>Teaching robots to care for people at home</li><li><svg class="ic" viewBox="0 0 40 40"><use href="#i-care"/></svg>Designing specialized care models for underserved patient populations</li><li><svg class="ic" viewBox="0 0 40 40"><use href="#i-bulb"/></svg>Bringing new ideas and companies into the world</li><li><svg class="ic" viewBox="0 0 40 40"><use href="#i-cap"/></svg>K-12 education and mentorship, and postgraduate retraining in the age of AI</li></ul>
+  </section>
 
-        <section>
-            <h2>Personal Interests</h2>
-            <ul class="section-list">
-                <li>Playing sports: soccer, beach volleyball, pickleball, golf</li>
-                <li>The Pittsburgh Steelers</li>
-                <li>Exploring the world</li>
-            </ul>
-        </section>
+  <section>
+    <h2>Personal Interests</h2>
+    <ul class="pt">
+      <li class="g"><div class="row"><svg class="ic" viewBox="0 0 40 40"><use href="#i-soccer"/></svg><svg class="ic" viewBox="0 0 40 40"><use href="#i-volley"/></svg><svg class="ic" viewBox="0 0 40 40"><use href="#i-paddle"/></svg><svg class="ic" viewBox="0 0 40 40"><use href="#i-golf"/></svg></div><p>Playing sports</p></li>
+      <li class="s"><svg class="ic" viewBox="0 0 40 40"><use href="#i-football"/></svg><p>The Pittsburgh Steelers</p></li>
+      <li class="w"><svg class="ic" viewBox="0 0 40 40"><use href="#i-orbit"/></svg><p>Exploring the world</p></li>
+    </ul>
+  </section>
 
-        <section>
-            <h2>Contact</h2>
-            <ul class="contact-links">
-                <li><a href="mailto:hapeman.doug@gmail.com">Email</a></li>
-                <li><a href="https://linkedin.com/in/doug-hapeman" target="_blank" rel="noopener">LinkedIn</a></li>
-            </ul>
-        </section>
+  <section>
+    <h2>Photos</h2>
+    <div class="pols"><div class="pol" style="transform:rotate(-2deg)"><div class="phx" role="button" tabindex="0" aria-label="Hiking a ridge above a waterfall (open larger)" style="background-image:url(img/photos/1-thumb.jpg)" data-full="img/photos/1.jpg"></div></div><div class="pol" style="transform:rotate(5deg)"><div class="phx" role="button" tabindex="0" aria-label="With two friends at a wedding (open larger)" style="background-image:url(img/photos/2-thumb.jpg)" data-full="img/photos/2.jpg"></div></div><div class="pol" style="transform:rotate(-3deg)"><div class="phx" role="button" tabindex="0" aria-label="Deadlifting in the gym (open larger)" style="background-image:url(img/photos/3-thumb.jpg)" data-full="img/photos/3.jpg"></div></div><div class="pol" style="transform:rotate(2deg)"><div class="phx" role="button" tabindex="0" aria-label="With a friend on a mountain trail above a lake (open larger)" style="background-image:url(img/photos/4-thumb.jpg)" data-full="img/photos/4.jpg"></div></div><div class="pol" style="transform:rotate(-4deg)"><div class="phx" role="button" tabindex="0" aria-label="On the pickleball court (open larger)" style="background-image:url(img/photos/5-thumb.jpg)" data-full="img/photos/5.jpg"></div></div><div class="pol" style="transform:rotate(3deg)"><div class="phx" role="button" tabindex="0" aria-label="With a friend at a rooftop bar (open larger)" style="background-image:url(img/photos/6-thumb.jpg)" data-full="img/photos/6.jpg"></div></div></div>
+  </section>
 
-        <section>
-            <h2>Where to Find Me</h2>
-            <p class="location">Based in New York · Often in San Diego & Pittsburgh</p>
-        </section>
-    </main>
+  <section>
+    <h2>Where to Find Me</h2>
+    <div class="sd1"><svg viewBox="0 0 720 230"><defs><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5D6"/><stop offset="0.5" stop-color="#F9D5B0"/><stop offset="1" stop-color="#F6A57A"/></linearGradient><linearGradient id="se3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C93A3"/><stop offset="1" stop-color="#1B5A68"/></linearGradient></defs>
+<rect width="720" height="150" fill="url(#sk3)"/><circle cx="330" cy="150" r="62" fill="#FFF4D6"/><rect y="150" width="720" height="80" fill="url(#se3)"/><g fill="#FFF4D6" opacity="0.85"><rect x="292.0" y="156" width="76" height="3" rx="1.500"/><rect x="302.0" y="166" width="56" height="3" rx="1.500"/><rect x="310.0" y="177" width="40" height="3" rx="1.500"/><rect x="319.0" y="189" width="22" height="3" rx="1.500"/></g><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M40 200q12-7 24 0t24 0 24 0 24 0"/><path d="M180 214q12-7 24 0t24 0 24 0"/></g><path d="M720 230V70C690 66 668 74 650 72 610 70 590 86 566 104 548 120 540 150 520 176 500 204 470 216 440 230z" fill="#123a44"/><g transform="translate(668 30) scale(0.4)" fill="none" stroke="#123a44" stroke-width="6" stroke-linecap="round"><path d="M-10 110C-12 70-6 34 0 0"/><path d="M0 0q-30-22-56-2M0 0q-24-36-50-30M0 0q2-34 30-42M0 0q30-20 54 0M0 0q26 2 40 28M0 0q-26 8-36 34"/></g><g transform="translate(700 36) scale(0.33)" fill="none" stroke="#123a44" stroke-width="6" stroke-linecap="round"><path d="M-10 110C-12 70-6 34 0 0"/><path d="M0 0q-30-22-56-2M0 0q-24-36-50-30M0 0q2-34 30-42M0 0q30-20 54 0M0 0q26 2 40 28M0 0q-26 8-36 34"/></g></svg><div class="tx"><span>Based in</span><b>San Diego</b></div></div>
+    </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="bizc"><b>Doug Hapeman</b><i>Founder & CEO of Mozy Care</i><div class="ct"><a class="em" data-u="guod.namepah" data-d="moc.liamg" href="#">hapeman.doug [at] gmail [dot] com</a><a href="https://linkedin.com/in/doug-hapeman" target="_blank" rel="noopener">linkedin.com/in/doug-hapeman</a></div></div>
+    </section>
+</main>
+
+<div id="lb"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button><div class="big"></div></div>
+<script>
+(function(){
+  // Email is assembled here so the address never appears in the page source.
+  document.querySelectorAll('a.em').forEach(function(a){
+    var r=function(t){return t.split('').reverse().join('')},e=r(a.dataset.u)+'@'+r(a.dataset.d);
+    a.textContent=e;
+    a.addEventListener('click',function(ev){ev.preventDefault();location.href='mai'+'lto:'+e;});
+  });
+  // Photo popup
+  var lb=document.getElementById('lb'),big=lb.querySelector('.big'),pols=[].slice.call(document.querySelectorAll('.pols .phx')),hero=[document.querySelector('.photo')],set=pols,i=0;
+  function show(){big.style.backgroundImage='url('+set[i].dataset.full+')';}
+  function open(list,k){set=list;i=k;show();lb.classList.toggle('solo',set.length<2);lb.classList.add('on');}
+  function go(d){i=(i+d+set.length)%set.length;show();}
+  [pols,hero].forEach(function(list){list.forEach(function(e,k){e.addEventListener('click',function(){open(list,k)});e.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open(list,k)}});});});
+  lb.querySelector('.pv').onclick=function(ev){ev.stopPropagation();go(-1)};
+  lb.querySelector('.nx').onclick=function(ev){ev.stopPropagation();go(1)};
+  lb.onclick=function(){lb.classList.remove('on')};
+  document.addEventListener('keydown',function(ev){if(!lb.classList.contains('on'))return;if(ev.key==='Escape')lb.classList.remove('on');if(ev.key==='ArrowLeft')go(-1);if(ev.key==='ArrowRight')go(1);});
+})();
+</script>
 </body>
 </html>
